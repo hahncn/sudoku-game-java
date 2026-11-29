@@ -7,7 +7,7 @@ gameplay and an updating gameboard.
 * **IDE:** Eclipse
 
 ## How to Run
-SudokuDriver.java is the interactive class for this project. Download all files from src and run SudokuDriver.java to play the game.
+SudokuDriver.java is the interactive class for this project. Download all files from [src](src) and run SudokuDriver.java to play the game.
 
 ## Gameplay Examples
 <img width="720" height="666" alt="image" src="https://github.com/user-attachments/assets/f0b56719-19e2-489d-8629-0f167a18fd81" />
